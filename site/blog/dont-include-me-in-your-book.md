@@ -3,6 +3,7 @@ title: "\"Don't include me in your book\""
 image: /img/dont.png
 date: 2026-11-25
 list: Thoughts
+draft: true
 ---
 
 The following texts were sent to me today,
@@ -368,6 +369,27 @@ But at some point we brought up the question,
 would you rather be alone in the woods with a man or bear.
 Despite me not answering, she figured my answer was bear,
 and seemingly blocked me, as I never heard from her again.
+
+#### The camera girl
+
+I forgot her name, but she takes photos of people
+over by the Michigan Ave bridge as her day job,
+which is where I would often sell Terrible Advice.
+She's from Russia or Ukraine or something.
+
+Since we worked near each other often,
+I decided to start talking to her one day.
+
+Anyway, she gave me her number,
+and we talked about maybe seeing a movie.
+
+But she has one of those faces
+that always looks like she's smiling,
+and to add to that, she has a personality
+that's constantly agreeable and friendly.
+
+So imagine my surprise when it turned out
+she wasn't flirting at all, just being polite.
 
 #### Addi
 
