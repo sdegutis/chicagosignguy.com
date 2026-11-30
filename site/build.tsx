@@ -145,7 +145,7 @@ function Html(attrs: { title: string, image?: string, children: any }) {
           {attrs.children}
         </main>
 
-        <footer>&copy; 2025-<script>{`document.write(new Date().getFullYear())`}</script> ChicagoSignGuy.com, All Rights Reserved. <a href="mailto:steven@chicagosignguy.com">Email me</a></footer>
+        <footer>&copy; 2025-<script>{`document.write(new Date().getFullYear())`}</script> ChicagoSignGuy.com, All Rights Reserved.</footer>
 
       </body>
     </html>
@@ -159,14 +159,8 @@ function HomePage(blogs: Blogs) {
       <p>Hi. I'm <a href="/about.html">Steven</a>.</p>
       <p>I do <a href="/articles.html">public surveys</a> in Chicago.</p>
       <p>I'm also writing some <a href="/book.html">books</a>.</p>
-      <p>You can email me at <a href="mailto:steven@chicagosignguy.com">steven@chicagosignguy.com</a>.</p>
 
       <MailingList />
-      {/* 
-      <img src='/img/cover1.png' alt="Cover 1" />
-      <img src='/img/cover2.png' alt="Cover 2" />
-      <img src='/img/cover3.png' alt="Cover 3" />
-      <img src='/img/cover4.png' alt="Cover 4" /> */}
 
     </article>
 
@@ -296,13 +290,6 @@ function BlogPage(blog: Blog, blogs: Blogs) {
 
       {blog.html}
     </article>
-
-    <h2>Feedback</h2>
-
-    <section>
-      <p>Comments have been disabled.</p>
-      <p>Send me an <a href="mailto:steven@ChicagoSignGuy.com?subject=hi">email</a> instead.</p>
-    </section>
 
     <p><a href='#main-article' class='back-to-top'>Back to top</a></p>
 

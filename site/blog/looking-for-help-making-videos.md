@@ -47,6 +47,4 @@ If not, also fine.
 
 Hit me up if you're interested, or send interested people my way.
 
-Email me at <steven@chicagosignguy.com>
-
 Thanks everyone.
