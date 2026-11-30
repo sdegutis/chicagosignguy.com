@@ -35,6 +35,8 @@ export function processSite(tree: FileTree) {
 
   const blogs: Blog[] = []
 
+  // const newfiles: { name: string, text: string, date: Date }[] = []
+
   pipeline.with('\.md$').do(file => {
     const text = file.content.toString('utf8')
     const { attributes, body } = fm(text)
@@ -51,8 +53,28 @@ export function processSite(tree: FileTree) {
     const date = new Date(+dateObj + 1000 * 60 * 60 * 12)
     const path = file.path.replace('.md', '.html')
     blogs.push({ path, draft, title, image, html, date, list })
+
+    // newfiles.push({
+    //   name: `.${file.path}.md`,
+    //   text: `# ${title}\n\n*${date.toLocaleDateString()}*\n${body}`,
+    //   date,
+    // })
+
   })
   blogs.sort((a, b) => -(b.date < a.date))
+
+  // newfiles.sort((a, b) => {
+  //   if (a.date < b.date) return -1
+  //   if (a.date > b.date) return 1
+  //   return 0
+  // })
+
+  // const str = newfiles.map(f => f.text).join('\n\n')
+  // writeFileSync('all.md', str)
+
+  // // newfiles.forEach(f => {
+  // //   writeFileSync(f.name, f.text)
+  // // })
 
   const posts = Object.entries(Object.groupBy(blogs, blog => blog.list))
     .sort((a, b) => order.indexOf(b[0]) - order.indexOf(a[0]))
