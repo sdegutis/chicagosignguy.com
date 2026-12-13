@@ -144,15 +144,15 @@ He was also interested in urbex, or the urban exploration of abandoned buildings
 
 ## The goth girl
 
-A young Jewish woman that I met while selling Terrible Advice one day. She was a bit flirty, and so I got her number, but told her my intentions of wanting to fall in love with someone but without sexuality at all. We went on a few dates around Chicago, I played piano for her for a bit, and we talked for hours and hours about everything that came to mind. I told her I was open to the idea of loosening up on my sexual morals. She kept texting me raunchy things, and I kept texting her likewise.
+In the middle of summer, a young Jewish woman that I met while selling Terrible Advice one day. She was a bit flirty, and so I got her number, but told her my intentions of wanting to fall in love with someone but without sexuality at all. We went on a few dates around Chicago, I played piano for her for a bit, and we talked for hours and hours about everything that came to mind. I told her I was open to the idea of loosening up on my sexual morals. She kept texting me raunchy things, and I sometimes texted her the same way.
 
-She was 19 and in college, and told me her parents were overprotective, and kept a close eye on her and all her whereabouts, so that dating would be hard. But she also told me not to believe everything people say. She kept trying to get me to install Signal and only talk to her there. A few months later, I put two and two together, and realized she probably had a boyfriend, and was trying to cheat on him with me.
+She was 19 and in college, and told me her parents were overprotective, and kept a close eye on her and all her whereabouts, so that dating would be hard. But, curiously, she also told me not to believe everything people say. She kept trying to get me to install Signal and only talk to her there. A few months later, I put two and two together, and realized that she probably had a boyfriend, and was trying to cheat on him with me.
 
-We only saw each other in person two times after the first meeting. I pushed her away several times through texts, but she kept texting me back. One of those times, she offered me oral sex if I came to Skokie, which I declined. Some days I hate that Catholicism is true.
+We only saw each other in person two times after the first meeting. I pushed her away several times through texts and deleting her number, but she kept texting me back, even after I kept asking who it was. One of those times, she offered me oral sex if I came to visit her in Skokie, which I declined. Some days I hate that Catholicism is objectively true. She was so pretty, too.
 
-One day I pushed her away permanently, saying "genuinely, fuck you, lose my number." It was not because of anything she had done wrong or offensive, but purely because I was so utterly lonely, and she had a reasonably busy life. I was simply hurting very badly by how few texts I get from anyone, ever, and I took it out on her in that one text. I never heard from her again.
+At one point I asked her to go kayaking with me, and she said it's overrated. Later, she asked me to go to an art museum with her, so I said it's overrated.
 
-This was mid summer.
+One day, she was texting me and I was overwhelmed with mixed emotions. On one hand, I was angry at God for forbidding sexuality before marriage. I was also angry at her for continuing to offer it, knowing I'm Catholic. On the other hand, I was feeling utterly lonely, and sad about how she was the only one left to keep texting me, and impatient at how busy her life was. So, unfairly, I texted her back saying "genuinely, fuck you, lose my number." I never heard from her again.
 
 ## The recovering girl
 
