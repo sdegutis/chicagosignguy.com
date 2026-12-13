@@ -17,7 +17,7 @@ This is a section from my book.
 > 
 > *The Princess Bride*
 
-Over the past year, I've met many people while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. Many of them are included here simply because their lives are an interesting part of the human experience that feels relevant to this book, and I've learned life lessons just from meeting them.
+Over the past year, I've met many people while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. Many of them are included here simply because our interactions were an interesting part of the core human experience and thus feel relevant to this book.
 
 ## The philosopher girl
 
@@ -34,6 +34,34 @@ She saw me again during my *Looking For My Soulmate* experiment, and she's the o
 I saw this same woman one night during the summer, during my *Homeless 99 Days in Chicago* experiment, when I was laying down to sleep on the sidewalk less than a block away from where we first met. She passed by, and it was fairly obvious that I was in her line of vision, but she didn't make eye contact. My heart jumped when I saw her, and then felt crushed, realizing I would never see or hear from her again, which to this day has been true.
 
 The same young man who came up and joined our very first discussion about philosophy, I saw him again a few times over the past year. One of those times I told him about this incident, and how occasionally I regretted my decision to not take her up on her offer, because she was *incredibly hot* and *unusually pretty*, but that ultimately I know my decision to decline was for the best.
+
+## The worse advice girl
+
+The most recent person I met, she came out holding a sign that said "even worse advice, $2" and said she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
+
+We talked for a bit while holding our signs, and two customers came up and bought some advice from us. I tried to give her all the money I made but she stuffed it into my coat pocket. She said she was thinking of dropping out and going toward psychology.
+
+As she was leaving, and I was saying goodbye, she suggested we exchange information, so I gave her my number. She texted me a few hours later and I asked for the photo her friend took of us.
+
+Being impatient and wanting to publish my book this upcoming week, I sent her a wall of text explaining that for my book I wanted to try to fall in love while being celibate, and asked if she was down. Naturally, she said no, and that it doesn't sound enjoyable at all. I haven't heard from her since, and I deleted her number like I always delete everyone's number.
+
+## The poetry girl
+
+I forgot her name. During the Ad Hoc Art Exhibit, I met a young woman who said she sells poetry in the park. She stopped and looked at my sign with deep curiosity. I asked her what she thought gave art its value. She said this is a topic she personally thinks about a lot. She bought one, I suggested it could be worth $1 or even a pack of gum, and she gave me $10.
+
+We talked a bit and I asked for her number. She agreed to plans to get coffee. At some point, I was bored holding my sign, so I looked up her name from Venmo, and found an article where she did an interview, and read the whole thing. Then I texted her about it, telling her I agreed with so much she said in it. She said she forgot she even did that interview a few years ago.
+
+I was much too forward, but I didn't realize it. I texted her a few more times over the next week, feeling we already had a strong rapport. I was bored on the train, and in the mood to sketch someone, so I used her venmo photo and sketched her and texted it to her, which she clearly found weird. Shortly after this, she never texted back once, and we never got coffee.
+
+## The rock concert girl
+
+I don't remember her name. A young black woman who was on break from work, who I flirted with a bit, who asked me to try to spell her name and talked about random stuff with me. I said she should sell Terrible Advice with me some time and she said sure.
+
+So I got her number, and we texted quite a few times that evening. She was at a friend's rock concert managing it for her, and doodling some art, and sent me what she was drawing, and I sent her some of what I drew.
+
+After that day, I apparently texted her far too much, and I got completely radio silence, until one day. I had crashed out that day and sent all 7 or so people the same text, saying that I'm tired of failing to figure out how to socialize.
+
+She said I should be a man and stop whining. She said she genuinely would have been down to do Terrible Advice with me at first. But she said I was texting her way too much, being a little bitch, and to lose her number.
 
 ## The teacher
 
@@ -116,9 +144,9 @@ After I moved out of Chicago, I saw him again, riding his bike. He said his boss
 
 When I was selling Terrible Advice one day, a man came up and asked if I had ever thought about acting. He gave me his number and said he's looking for someone to play a part in a movie he's shooting. I was open to it, as this was shortly after I started my summer experiment.
 
-So I checked out his YouTube channel and found a lot of amateur short film experiments, which I thought were rather interesting. We met up at a coffee shop one morning to discuss the vision he had for the film, and the role he had in mind for me, which was literally just me selling Terrible Advice to the main character. I still said I was open to it, though the movie sounded less interesting than I'd hoped.
+So I checked out his YouTube channel and found a lot of amateur short film experiments, which I thought were somewhat interesting, though not impressive. We met up at a coffee shop one morning to discuss the vision he had for the film, and the role he had in mind for me, which was literally just me selling Terrible Advice to the main character.
 
-Eventually I emailed him and said I don't think I'm the right man for the part, and gave him my reasons why.
+I still said I was open to it, though the movie sounded even less interesting than I'd hoped. Eventually I emailed him and said I don't think I'm the right man for the part.
 
 ## The two travelers
 
@@ -197,14 +225,6 @@ I only saw her a few times during the summer when I lived in Chicago. Maybe twic
 
 Later, probably another night, she came up to me again and asked for money. I told her I only had $5 on me, and she offered sexual acts for it. I told her I was only looking for love, not sex, and suggested she would be happier if she found true love. I asked if she believed in true love like in the fairy tales, and she said no. I told her I could get sex for free if I wanted, and she scoffed, saying what she has to offer is far better than free sex. She eventually left when she realized I wasn't going to pay for sex.
 
-## The poetry girl
-
-I forgot her name. During the Ad Hoc Art Exhibit, I met a young woman who said she sells poetry in the park. She stopped and looked at my sign with deep curiosity. I asked her what she thought gave art its value. She said this is a topic she personally thinks about a lot. She bought one, I suggested it could be worth $1 or even a pack of gum, and she gave me $10.
-
-We talked a bit and I asked for her number. She agreed to plans to get coffee. At some point, I was bored holding my sign, so I looked up her name from Venmo, and found an article where she did an interview, and read the whole thing. Then I texted her about it, telling her I agreed with so much she said in it. She said she forgot she even did that interview a few years ago.
-
-I was much too forward, but I didn't realize it. I texted her a few more times over the next week, feeling we already had a strong rapport, and she never texted back once, and we never got coffee. I'm an idiot.
-
 ## The detransitioner
 
 He transitioned to female around 20, and now around 30 is transitioning back to male, and has recently begun to practice Catholicism again. He's in a band, and going to college for software.
@@ -276,16 +296,6 @@ After that, she alternated between not talking to me, and not even making eye co
 Once, I saw her as I was walking to my survey spot, and stopped and asked her why she felt uncomfortable or afraid around me. She said she wasn't, that she was simply battling something internal, and trying not to kill herself. I told her I'd leave her alone and hoped she wouldn't take her life.
 
 The last time I ever saw her, she was passing me by as I was talking to one of my friends, and I said "hey, I know you!" and she just smiled and kept walking. That was a week or so ago.
-
-## The rock concert girl
-
-I don't remember her name. A young black woman who was on break from work, who I flirted with a bit, who asked me to try to spell her name and talked about random stuff with me.
-
-I got her number, and we texted quite a few times that evening. She was at a friend's rock concert managing it for her, and doodling some art, and sent me what she was drawing, and I sent her some of what I drew.
-
-After that day, I apparently texted her far too much, and I got completely radio silence, until one day. I had crashed out that day and sent all 7 or so people the same text, saying that I'm tired of failing to figure out how to socialize.
-
-She said I should be a man and stop whining like a little bitch. She also told me I was texting too much, and to lose her number.
 
 ## The welder
 
@@ -407,28 +417,12 @@ Another night, as I was relighting my cigar out of the wind, a small group of ba
 
 Later that night, I went in to that bar, and it was excessively loud. I hate bars, I relish the peace of a quiet winter night. Anyway, I went in looking for the bartender. The girl from earlier that evening came up to me and said she was happy to see me, and that she'd be right back. Another bartender recognized me from selling terrible advice, and gave me a fist bump. People have said I'm a bit of a local celebrity. He gave me a drink on the house, and I asked if that other bartender was here, and he said she'd left. So I left, kind of disappointed.
 
-## The gym bro
+## The girl from the Prologue
 
-A young Mexican Catholic man and gym bro. He still has my number but hasn't texted me in a long time. He doesn't really belong on this list. He's a genuine guy, a good guy. But he's the only person who still has my number and still might text me one day.
+In the (Prologue)[/blog/prologue.html] of this book, I told a true story that happened to me about 4 years ago. What I left out is what happened afterward.
 
-## Quake Live players
+That night, after she left, I texted her a photo of Dick Cheney, telling her that it was a "dick pic." She sent me a photo of the dinner she was making. I forget what else we said that night, but we were still vibing over text.
 
-Halfway through my homeless experiment in Chicago, I got so bored that I looked up what old games I had on my computer, and found Quake Live. I had forgotten entirely about this, having last played it over a decade ago.
+But the next day I was feeling sad that she would be moving soon. So I texted asking if there's any last thing she wanted to tell me, since we would never be able to see each other ever again. She texted back saying "that's weird as fuck" and "lose my number".
 
-I'm not very good at video games anymore, not like I used to be anyway. The Chicago servers were filled with people who had been playing for decades, some of them with no break. So most of that time was spent dying within seconds of spawning.
-
-So I had to find ways to entertain myself in unorthodox ways. One of them was renaming myself to "a friendly turtle", crouch-walking everywhere, and just not shooting anyone, instead typing in the chat things like "hi! im a frindly turlt! plz dont hurt me mister :)" Surprisingly, half the players *didn't* shoot me! A few of them even began to protect me, hovering around me and shooting players who were near me. But most of them just used me for free kills, seemingly obsessed with a number on a screen.
-
-During this time, I met so many interesting people, like drunken_brewmaster, Nice Beaver (now Spirited Beaver), Huaza, Throngler, 275 Mangere, and more. I got to know some of them pretty well, playing Quake a significant portion of my days off. Beaver would often spectate me without me even knowing, and give me helpful tips from the chat. Several of them said I was improving at the game unusually quickly. Many of them talked with me about their lives and beliefs about life, and I found out many of them are old and retired, many of them are politically liberal or even communistic, some of them are young and getting into an old game, some of them love AI, some hate it. Some of them grew to hate me because I chatted too much, some because of my shenanigans.
-
-For example, to entertain myself, I would leave the match and spectate just before dying to one of them, and rejoin immediately, which infuriated some of them, including an admin who banned me for a few months due to it. One day I found a glitch to force specific-weapon-only against everyone's will, and we had some great matches like nades-only-Aerowalk and mines-only-Bloodrun. Even the owner of the server joined for a few of these matches. But I overused it and he had to disable that plugin.
-
-## The girl from the story
-
-In a sample prologue I wrote, which I probably won't be including in my book, I told a true story that happened to me about 4 years ago. What I left out is what happened afterward.
-
-First, I got her number shortly after meeting her, before the events of that story happened.
-
-That night, afters she left, I sent her a photo of Dick Cheney, telling her that it was a "dick pic." She sent me a photo of the dinner she was making. I forget what else we said that night, but we were still vibing over text.
-
-The next day I was feeling sad that she would be moving soon. So I texted asking if there's any last thing she wanted to tell me, since we would never be able to see each other ever again. She texted back saying "that's weird as fuck" and "lose my number". It didn't occur to me until years later that we could see each other again, all one of us had to do was move or travel.
+It didn't occur to me until years later that people could just travel to visit each other. I've never traveled or moved, so the thought just never crossed my mind.
