@@ -1,5 +1,5 @@
 ---
-title: I'm a loser
+title: People I've met
 image: /img/lesbian.jpg
 date: 2026-12-13
 list: Thoughts
@@ -8,12 +8,6 @@ list: Thoughts
 This article is taken from a chapter in my book,
 detailing the interactions I've had with people
 over the past year while doing signs in Chicago.
-
-I'm including it because I think it's proof
-that I'm just irreparably incompetent,
-but would like other people's feedback.
-
----
 
 > "Who are you?"
 > 
@@ -130,7 +124,7 @@ So I checked out his YouTube channel and found a lot of amateur short film exper
 
 I still said I was open to it, though the movie sounded even less interesting than I'd hoped. Eventually I emailed him and said I don't think I'm the right man for the part.
 
-## The detransitioner
+## The detransitioning guy
 
 He transitioned to female around 20, and now around 30 is transitioning back to male, and has recently begun to practice Catholicism again. He's in a band, and going to college for software.
 
@@ -178,7 +172,7 @@ Once, I saw her as I was walking to my survey spot, and stopped and asked her wh
 
 The last time I ever saw her, she was passing me by as I was talking to one of my friends, and I said "hey, I know you!" and she just smiled and kept walking. That was a week or so ago.
 
-## The welder
+## The welder girl
 
 A young woman, a professional welder with colored hair, who I met while doing my Awkward Smalltalk Only $2 sign. I motioned for her to come over because I liked her aesthetic, but she said she didn't have money, and I told her I'd give it to her for free because I liked her style.
 
@@ -210,7 +204,7 @@ A day or a few days later, I texted him saying it was a mistake, that I can't po
 
 But he texted me back, trying to be encouraging, saying that it's hard for men out there, and that he's still down to hang out and get drinks. I insisted that it's hopeless for me.
 
-## The evangelist killer
+## The homeschooled girl
 
 I forget her name, but I met her about a year ago.
 
@@ -246,7 +240,7 @@ We never went thrifting.
 
 One day I overtly asked if she wanted to hook up, and by her reply she was clearly caught off guard, and never texted me back after that.
 
-## The Russian
+## The Russian girl
 
 Something like that. A young black Russian woman, who I met at the library. We texted, we hung out once, we went thrifting together once.
 
@@ -274,7 +268,7 @@ Anyway, she gave me her number, and we talked about maybe seeing a movie.
 
 But she has one of those faces that always looks like she's smiling, and to add to that, she has a personality that's constantly agreeable and friendly.
 
-So imagine my surprise when it turned out she wasn't flirting at all, just being polite.
+So imagine my surprise when it turned out she wasn't flirting at all, just being polite. I asked a flirty question she didn't take well, apologized, and we never spoke again.
 
 ## The bartender
 
