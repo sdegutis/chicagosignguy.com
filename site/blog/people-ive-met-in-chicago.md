@@ -1,7 +1,7 @@
 ---
 title: I feel like a loser
 image: /img/lesbian.jpg
-date: 2026-12-13
+date: 2026-12-12
 list: Thoughts
 ---
 
