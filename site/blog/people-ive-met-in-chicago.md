@@ -41,7 +41,7 @@ I was much too forward, but I didn't realize it. I texted her a few more times o
 
 I don't remember her name. A young black woman who was on break from work, who I flirted with a bit, who asked me to try to spell her name and talked about random stuff with me. She had me guess what she did for a living, which I couldn't figure out after a few tries and clues, and she said she was a special education assistant teacher.
 
-I said she should sell Terrible Advice with me some time and she said sure, so I got her number, and we texted a lot that day. That night, she was at a friend's rock concert, managing it for her, while doodling some art. She sent me some NSFW doodles, and I sent her some I drew.
+I said she should sell Terrible Advice with me some time and she said sure, so I got her number, and we texted a lot that day. That night, she was at a friend's rock concert, managing it for her, while doodling some art. She sent me some of her NSFW doodles, and I sent her some of my NSFW sketches.
 
 After that day, I apparently texted her far too much, and I got completely radio silence, until one day. I had crashed out that day and sent all 7 or so people the same text, saying that I'm tired of failing to figure out how to socialize.
 
