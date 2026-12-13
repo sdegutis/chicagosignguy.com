@@ -43,9 +43,9 @@ I don't remember her name. A young black woman who was on break from work, who I
 
 I said she should sell Terrible Advice with me some time and she said sure, so I got her number, and we texted a lot that day. That night, she was at a friend's rock concert, managing it for her, while doodling some art. She sent me some of her nsfw doodles, and I sent her some of my nsfw sketches.
 
-After that day, I apparently texted her far too much, and I got completely radio silence, until one day. I had crashed out that day and sent all 7 or so people the same text, saying that I'm tired of failing to figure out how to socialize.
+After that day, I texted her some more, and I got completely radio silence, until one day. I had crashed out that day and sent all 7 or so people the same text, saying that I'm tired of failing to figure out how to socialize.
 
-She said I should be a man and stop whining. She said she genuinely would have been down to do Terrible Advice with me at first. But she said I was texting her way too much, being a little bitch, and to lose her number.
+She replied saying I should be a man and stop whining. She said she genuinely would have been down to do Terrible Advice with me at first. But she said I was texting her way too much, being a little bitch, and to lose her number.
 
 ## The hippie girl
 
@@ -146,7 +146,7 @@ He was also interested in urbex, or the urban exploration of abandoned buildings
 
 A young Jewish woman that I met while selling Terrible Advice one day. She was a bit flirty, and so I got her number, but told her my intentions of wanting to fall in love with someone but without sexuality at all. We went on a few dates around Chicago, I played piano for her for a bit, and we talked for hours and hours about everything that came to mind. I told her I was open to the idea of loosening up on my sexual morals. She kept texting me raunchy things, and I kept texting her likewise.
 
-She was 19 and in college, and told me her parents were overprotective, and kept a close eye on her and all her whereabouts, so that dating would be hard. But she also told me not to believe everything people say. She kept trying to get me to install Signal and only talk to her there. A few months later, I put two and two together, and realized she had a boyfriend, and that she was trying to cheat on him with me.
+She was 19 and in college, and told me her parents were overprotective, and kept a close eye on her and all her whereabouts, so that dating would be hard. But she also told me not to believe everything people say. She kept trying to get me to install Signal and only talk to her there. A few months later, I put two and two together, and realized she probably had a boyfriend, and was trying to cheat on him with me.
 
 We only saw each other in person two times after the first meeting. I pushed her away several times through texts, but she kept texting me back. One of those times, she offered me oral sex if I came to Skokie, which I declined. Some days I hate that Catholicism is true.
 
