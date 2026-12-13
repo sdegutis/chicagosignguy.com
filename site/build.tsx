@@ -337,7 +337,7 @@ function AboutPage() {
 
       <p>
         My name is Steven.
-        I'm a successful software engineer and best selling <a href="https://gospelbygenz.com/">author</a>.
+        I'm a successful software engineer and best selling author.
         But I feel deeply <b>unfulfilled</b>.
         I think I'm meant for more than making banks richer.
       </p>
