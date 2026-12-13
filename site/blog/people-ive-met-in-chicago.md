@@ -144,7 +144,7 @@ He was also interested in urbex, or the urban exploration of abandoned buildings
 
 ## The goth girl
 
-In the middle of summer, a young Jewish woman that I met while selling Terrible Advice one day. She was a bit flirty, and so I got her number, but told her my intentions of wanting to fall in love with someone but without sexuality at all. We went on a few dates around Chicago, I played piano for her for a bit, and we talked for hours and hours about everything that came to mind. I told her I was open to the idea of loosening up on my sexual morals. She kept texting me raunchy things, and I sometimes texted her the same way.
+In the middle of summer, a young Jewish woman that I met while selling Terrible Advice one day. She was a bit flirty, and so I got her number, but told her my intentions of wanting to fall in love with someone but without sexuality at all. We went on a few dates around Chicago, I played piano for her for a bit, and we talked for hours and hours about everything that came to mind. She kept texting me raunchy things, and I sometimes texted her the same way.
 
 She was 19 and in college, and told me her parents were overprotective, and kept a close eye on her and all her whereabouts, so that dating would be hard. But, curiously, she also told me not to believe everything people say. She kept trying to get me to install Signal and only talk to her there. A few months later, I put two and two together, and realized that she probably had a boyfriend, and was trying to cheat on him with me.
 
@@ -176,9 +176,9 @@ The last time I ever saw her, she was passing me by as I was talking to one of m
 
 ## The welder
 
-A young woman, a professional welder with colored hair, who I met while doing one of my money making signs. She seemed cool and we vibed quite well I thought. I got her number and tried to schedule hanging out.
+A young woman, a professional welder with colored hair, who I met while doing my Awkward Smalltalk Only $2 sign. I motioned for her to come over because I liked her aesthetic, but she said she didn't have money, and I told her I'd give it to her for free because I liked her style.
 
-After a week or something, she texted back, saying that she didn't text back for so long because she wasn't sure how to ask whether I was romantically interested or not, and telling me up front that she has a boyfriend.
+She seemed cool and we vibed quite well I thought. I got her number and tried to schedule hanging out. After a week or something, she texted back, saying that she didn't text back for so long because she wasn't sure how to ask whether I was romantically interested or not, and telling me up front that she has a boyfriend.
 
 I also wasn't sure what my intentions were at the time. I still thought she was cool and said we should hang out, and said her boyfriend's probably cool and he should come too.
 
