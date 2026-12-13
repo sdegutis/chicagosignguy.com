@@ -1,5 +1,5 @@
 ---
-title: People I've met
+title: I feel like a loser
 image: /img/lesbian.jpg
 date: 2026-12-13
 list: Thoughts
@@ -8,6 +8,11 @@ list: Thoughts
 This article is taken from a chapter in my book,
 detailing the interactions I've had with people
 over the past year while doing signs in Chicago.
+
+I'm including it because today's survey
+is about how I feel like a loser,
+and this article, this part of my book,
+paints a clear picture of why I feel that way.
 
 > "Who are you?"
 > 
@@ -23,9 +28,9 @@ The most recent person I met, she came out holding a sign that said "even worse 
 
 We talked for a bit while holding our signs, and two customers came up and bought some advice from us. I tried to give her all the money I made but she stuffed it into my coat pocket. She said she was thinking of dropping out and going toward psychology.
 
-As she was leaving, and I was saying goodbye, she suggested we exchange information, so I gave her my number. She texted me a few hours later and I asked for the photo her friend took of us.
+As she was leaving, and I was saying goodbye, she suggested we exchange information, so I gave her my number. She texted me a few hours later, and I asked for the photo her friend took of us. We texted a little more, and made tentative plans to hang out after her finals were over.
 
-Being impatient and wanting to publish my book this upcoming week, I sent her a wall of text explaining that for my book I wanted to try to fall in love while being celibate, and asked if she was down. Naturally, she said no, and that it doesn't sound enjoyable at all. I haven't heard from her since, and I deleted her number like I always delete everyone's number.
+But being impatient and wanting to publish my book this upcoming week, and having a feeling of eager excitement, I sent her a wall of text explaining that for my book I wanted to try to fall in love while being celibate, and asked if she was down. Naturally, she said no, and that it doesn't sound enjoyable at all. I haven't heard from her since, and I deleted her number like I always delete everyone's number.
 
 ## The poetry girl
 
