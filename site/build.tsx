@@ -392,7 +392,15 @@ function BookPage() {
 
     <article>
 
-      <p>I'm working on a few books:</p>
+      <p>
+        I've published 4 books and am working on 3 more.
+        The one relevant to this website is called What Is Love,
+        and it's a documentary of my year-long experiment in Chicago
+        to explore the human experience in its authentic rawness.
+        It should be published this upcoming week, the week before Christmas.
+      </p>
+
+      {/* <p>I'm working on a few books:</p>
 
       <img src='/img/cover1.png' alt="Cover 1" />
       <img src='/img/cover2.png' alt="Cover 2" />
@@ -412,7 +420,7 @@ function BookPage() {
       <a class='combinedcoverbook' href='https://www.amazon.com/dp/B0CY257G9W'>
         <img src='/img/cover8b.jpg' alt="Cover 8b" />
         <img src='/img/cover8a.jpg' alt="Cover 8a" />
-      </a>
+      </a> */}
 
     </article>
 
