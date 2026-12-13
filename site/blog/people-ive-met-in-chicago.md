@@ -1,15 +1,19 @@
 ---
-title: People I've met in Chicago
+title: I'm a loser
 image: /img/lesbian.jpg
 date: 2026-12-13
 list: Thoughts
 ---
 
-This is a section from my book.
+This article is taken from a chapter in my book,
+detailing the interactions I've had with people
+over the past year while doing signs in Chicago.
+
+I'm including it because I think it's proof
+that I'm just irreparably incompetent,
+but would like other people's feedback.
 
 ---
-
-# People I've Met
 
 > "Who are you?"
 > 
@@ -282,7 +286,7 @@ Later that night, I went in to that bar, and it was excessively loud. I hate bar
 
 ## The girl from the Prologue
 
-In the (Prologue)[/blog/prologue.html] of this book, I told a true story that happened to me about 4 years ago. What I left out is what happened afterward.
+In the [Prologue](/blog/prologue.html) of this book, I told a true story that happened to me about 4 years ago. What I left out is what happened afterward.
 
 That night, after she left, I texted her a photo of Dick Cheney, telling her that it was a "dick pic." She sent me a photo of the dinner she was making. I forget what else we said that night, but we were still vibing over text.
 
