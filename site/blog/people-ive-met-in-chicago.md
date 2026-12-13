@@ -19,22 +19,6 @@ This is a section from my book.
 
 Over the past year, I've met many people while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. Many of them are included here simply because our interactions were an interesting part of the core human experience and thus feel relevant to this book.
 
-## The philosopher girl
-
-She was the first person I met. I didn't realize she was an SAIC student. I had sat down with a sign, one of my very first signs, at the end of the summer of 2025, which said "will debate theology for a nickel." She was one of only two people to come up to me. We had a long conversation, probably 45 minutes, halfway through which she stopped bending over and sat down next to me. She was naming philosophers I'd never heard of, and I was naming ones she'd never heard of, and we talked about many topics. She told me her heart longs to find ways to help other people. A young man joined our conversation, someone she had met once or twice. She later told me that she had went on a date with him once, but that he seemed too interested in himself and not really interested in her and her thoughts.
-
-I saw her a few more times. One of them I remember vividly. It was a cold December day, and she showed me a paper she had written and printed and was going to show one of her professors she was going to have coffee with. We talked about the nature of communication, and of romantic relationships. There was one point in that conversation where it was a perfect opportunity for me to smoothly relate the conversation to her and ask her to go on a date, so I did. Immediately after that, a large truck blared its horn for a solid 15 seconds, so loudly that we couldn't hear each other and had to stand there in awkwardness, laughing together at the perfectly awful timing.
-
-When we could hear each other again, I mentioned my desire to find romance while being celibate. She asked why I was firm on being celibate. I told her one of my reasons is because I want to make sure that the person I'm with is with me for *me*, because they actually enjoy my company, and that they're not just using me selfishly. She insisted, multiple times, that it's entirely possible for a person to want to be with you physically, and for it to *not* be selfish.
-
-Seeing that I wasn't going to convince her on that point, I added there were other reasons, too, such as wanting to follow the ideal of Joseph and Mary, the parents of Jesus, who were celibate their whole lives. She said, "you're still trying to be virtuous?" with palpable disappointment mixed with a little pity. I added that it wouldn't be appropriate for me to hook up with an SAIC student, as word would get around, and people would think I'm only doing my signs and surveys for that purpose. She suggested that I shouldn't care what other people think.
-
-She saw me again during my *Looking For My Soulmate* experiment, and she's the one who told me that it seems I'm looking for a female version of myself. I think, in retrospect, I might have been, but more so I was looking (at the time) for my Marla Singer.
-
-I saw this same woman one night during the summer, during my *Homeless 99 Days in Chicago* experiment, when I was laying down to sleep on the sidewalk less than a block away from where we first met. She passed by, and it was fairly obvious that I was in her line of vision, but she didn't make eye contact. My heart jumped when I saw her, and then felt crushed, realizing I would never see or hear from her again, which to this day has been true.
-
-The same young man who came up and joined our very first discussion about philosophy, I saw him again a few times over the past year. One of those times I told him about this incident, and how occasionally I regretted my decision to not take her up on her offer, because she was *incredibly hot* and *unusually pretty*, but that ultimately I know my decision to decline was for the best.
-
 ## The worse advice girl
 
 The most recent person I met, she came out holding a sign that said "even worse advice, $2" and said she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
@@ -51,7 +35,7 @@ I forgot her name. During the Ad Hoc Art Exhibit, I met a young woman who said s
 
 We talked a bit and I asked for her number. She agreed to plans to get coffee. At some point, I was bored holding my sign, so I looked up her name from Venmo, and found an article where she did an interview, and read the whole thing. Then I texted her about it, telling her I agreed with so much she said in it. She said she forgot she even did that interview a few years ago.
 
-I was much too forward, but I didn't realize it. I texted her a few more times over the next week, feeling we already had a strong rapport. I was bored on the train, and in the mood to sketch someone, so I used her venmo photo and sketched her and texted it to her, which she clearly found weird. Shortly after this, she never texted back once, and we never got coffee.
+I was much too forward, but I didn't realize it. I texted her a few more times over the next week, feeling we already had a strong rapport. I was bored on the train, and in the mood to sketch someone, so I used her Venmo photo and sketched her and texted it to her, which she clearly found weird. Shortly after this, she never texted back once, and we never got coffee.
 
 ## The rock concert girl
 
@@ -62,6 +46,40 @@ So I got her number, and we texted quite a few times that evening. She was at a 
 After that day, I apparently texted her far too much, and I got completely radio silence, until one day. I had crashed out that day and sent all 7 or so people the same text, saying that I'm tired of failing to figure out how to socialize.
 
 She said I should be a man and stop whining. She said she genuinely would have been down to do Terrible Advice with me at first. But she said I was texting her way too much, being a little bitch, and to lose her number.
+
+## The hippie girl
+
+On May 9th, a young woman who I met while doing my Awkward Smalltalk sign in early May. She graduated from SAIC a year or two prior, and was doing art and unemployed. She had just broken up with her boyfriend but missed him terribly. She showed me some art on her phone, and I asked about the meaning of some of it, and she said her boyfriend never asked her that. We talked about our parents, our beliefs, and many other random topics.
+
+This lasted for an hour or two, and it turned into an ad hoc date, which I didn't realized at the time. At the end, we shook hands, then talked a bit more, then shook hands again, then she waited at the stoplight and I came up to her and talked for a little longer, and we shook hands again and she left. Each of these three times we parted ways, we were both smilingly happy to see each other again. But it didn't occur to me until a few months later that those were perfect moments for a first kiss. Fuck.
+
+Later that night, over text, I told her I was homeless (this was during my 99 days homeless in chicago experiment over the summer). She replied suggesting some resources that could help me. This was May 9th I believe.
+
+The only next time I saw her, I was wandering Chicago at night, lonely and bored, audibly cursing God for making me this way. I coincidentally saw her with some of her friends, made it even more awkward, and left.
+
+She never texted me back after that.
+
+## The philosopher girl
+
+She was the first person I met. I didn't realize she was an SAIC student. I had sat down with a sign, one of my very first signs, at the end of the summer of 2025, which said "will debate theology for a nickel." She was one of only two people to come up to me. We had a long conversation, probably 45 minutes, halfway through which she stopped bending over and sat down next to me. She was naming philosophers I'd never heard of, and I was naming ones she'd never heard of, and we talked about many topics. She told me her heart longs to find ways to help other people. A young man joined our conversation, someone she had met once or twice. She later told me that she had went on a date with him once, but that he seemed too interested in himself and not really interested in her and her thoughts.
+
+I saw her a few more times. One of them I remember vividly. It was a cold December day, and she showed me a paper she had written and printed and was going to show one of her professors she was going to have coffee with. We talked about the nature of communication, and of romantic relationships. There was one point in that conversation where it was a perfect opportunity for me to smoothly relate the conversation to her and ask her to go on a date, so I did. Immediately after that, a large truck blared its horn for a solid 15 seconds, so loudly that we couldn't hear each other and had to stand there in awkwardness, laughing together at the perfectly awful timing.
+
+When we could hear each other again, I mentioned my desire to find romance while being celibate. She asked why I was firm on being celibate. I told her one of my reasons is because I want to make sure that the person I'm with is with me for *me*, because they actually enjoy my company, and that they're not just using me selfishly. She insisted, multiple times, that it's entirely possible for a person to want to be with you physically, and for it to *not* be selfish.
+
+Seeing that I wasn't going to convince her on that point, I added there were other reasons, too, such as wanting to follow the ideal of Joseph and Mary, the parents of Jesus, who were celibate their whole lives. She said, "you're still trying to be virtuous?" with palpable disappointment mixed with a little pity. I added that it wouldn't be appropriate for me to hook up with an SAIC student, as word would get around, and people would think I'm only doing my signs and surveys for that purpose. She suggested that I shouldn't care what other people think.
+
+She saw me again during my *Looking For My Soulmate* experiment, and she's the one who told me that it seems I'm looking for a female version of myself. I think, in retrospect, I might have been, but more so I was looking (at the time) for my Marla Singer.
+
+I saw this same woman one night during the summer, during my *Homeless 99 Days in Chicago* experiment, when I was laying down to sleep on the sidewalk less than a block away from where we first met. She passed by, and it was fairly obvious that I was in her line of vision, but she didn't make eye contact. My heart jumped when I saw her, and then felt crushed, realizing I would never see or hear from her again, which to this day has been true.
+
+The same young man who came up and joined our very first discussion about philosophy, I saw him again a few times over the past year. One of those times I told him about this incident, and how occasionally I regretted my decision to not take her up on her offer, because she was *incredibly hot* and *unusually pretty*, but that ultimately I know my decision to decline was for the best.
+
+## The principled guy
+
+While I was doing the homeless experiment, laying down next to my homeless survey, one man came up to me and talked to me like I was a normal human being. He asked me questions about why I was doing the survey, and we talked a bit about our similar careers. I mentioned that my last software client was stolen from me by AI a few years ago. He said he is firmly against AI, but is not forced to use it by his employers.
+
+After I moved out of Chicago, I saw him again, riding his bike. He said his boss still hasn't fired him, but that they told him to no longer preach against AI at work. We agreed it would have been useless anyway, as the people who don't yet agree with him are not likely to change their minds at this point. He said he's looking forward to my book, and I wonder if he'll read this part and recognize that it was him. The one other thing I can remember is that he avoids all social media except reddit. I have a lot of hope for this man.
 
 ## The teacher
 
@@ -133,12 +151,6 @@ A few of them never talked to me, never even looked at me. Some of them walked b
 I don't remember most of them, or our conversations, though I wrote down their thoughts in previous chapters, when applicable and unique. Some of them hung out with me when I was taking breaks in the alley behind the school. According to the tour guides who often went through there, that alley was called Death Alley because of a theater fire long ago, and some believe it's haunted. Being a Catholic, I don't.
 
 Some of them told me that my surveys are legitimate performance art. Some told me that my survey topics are often discussed in their classes, and that I'm a bit of a celebrity in their school, rather unfortunately. But that was last school year. After the summer experiment of being homeless in Chicago for 99 days, I bet popular opinion of me in that school has probably dropped significantly.
-
-## The principled guy
-
-While I was doing the homeless experiment, laying down next to my homeless survey, one man came up to me and talked to me like I was a normal human being. He asked me questions about why I was doing the survey, and we talked a bit about our similar careers. I mentioned that my last software client was stolen from me by AI a few years ago. He said he is firmly against AI, but is not forced to use it by his employers.
-
-After I moved out of Chicago, I saw him again, riding his bike. He said his boss still hasn't fired him, but that they told him to no longer preach against AI at work. We agreed it would have been useless anyway, as the people who don't yet agree with him are not likely to change their minds at this point. He said he's looking forward to my book, and I wonder if he'll read this part and recognize that it was him. The one other thing I can remember is that he avoids all social media except reddit. I have a lot of hope for this man.
 
 ## The amateur filmmaker
 
@@ -240,18 +252,6 @@ One day I texted him while in a bad mood, saying I give up on life. Usually he w
 One of the art students talked to me during my surveys many times, fairly early on. He was very soft spoken, difficult to hear much of the time. He had an interest in Dostoevsky, and kept recommending to me a few of his books, namely *Notes from Underground*, and recommended the works of a philosopher whose name I can't remember.
 
 He was also interested in urbex, or the urban exploration of abandoned buildings and areas, and said he's part of the "graf" (graffiti) scene. I asked him if he knows a place to stash my signs between surveys. Later, I saw him during my homeless experiment, and explained that that's why I asked about where to stash my signs. While handing me a beer, he said I could have just told him I was homeless and he would have been cool with it.
-
-## The hippie
-
-A young woman who I met while doing my Awkward Smalltalk sign in early May. She graduated from SAIC a year or two prior, and was doing art and unemployed. She had just broken up with her boyfriend but missed him terribly. She showed me some art on her phone, and I asked about the meaning of some of it, and she said her boyfriend never asked her that. We talked about our parents, our beliefs, and many other random topics.
-
-This lasted for an hour or two, and it turned into an ad hoc date, which I didn't realized at the time. At the end, we shook hands, then talked a bit more, then shook hands again, then she waited at the stoplight and I came up to her and talked for a little longer, and we shook hands again and she left. Each of these times we departed, we were both happy to see each other again. But it didn't occur to me until a few months later that those were perfect moments for a first kiss.
-
-Later that night, over text, I told her I was homeless (this was during my 99 days homeless in chicago experiment over the summer). She replied suggesting some resources that could help me. This was May 9th I believe.
-
-The only next time I saw her, I was wandering Chicago at night, lonely and bored, audibly cursing God for making me this way. I coincidentally saw her with some of her friends, made it even more awkward, and left.
-
-She never texted me back after that.
 
 ## The blonde guy
 
