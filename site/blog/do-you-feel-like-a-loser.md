@@ -7,7 +7,7 @@ list: Surveys
 
 ## Backstory
 
-I chose this survey topic because today
+I chose this survey topic because
 [I feel like a loser](/blog/people-ive-met-in-chicago.html).
 
 ## Results
