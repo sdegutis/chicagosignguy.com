@@ -55,6 +55,16 @@ back in like May or so, when I was still drawing,
 of Scott Pilgrim kissing Ramona Flowers.
 It's my favorite thing I've ever drawn.
 
+My [Prologue](/blog/prologue.html) is about my attempt to find love,
+and I was hoping that my Epilogue would parallel it,
+finally finding a perfect fairy tale First Kiss ending.
+I suppose my Epilogue will be about how I failed to, instead.
+
+Anyway, I'll come to my spot next Sunday at 1pm,
+just to say hi to the 3 people reading this right now,
+assuming they don't have lives or busy schedules.
+(They do.)
+
 *I hope my theology is correct,
 which says that God will let you die
 when you have fulfilled your purpose in this life.
@@ -71,5 +81,17 @@ I am eager to meet St. Thomas More,
 and St. Francis of Assisi, and St. Augustine,
 and St. Benedict, and St. Francis de Sales,
 and St. Stephen, and St. Paul, and...
-Anyway, 4 books down, 3 to go,
+Anyway, 4 books already published, 3 to go,
 and all three are mostly done.*
+
+Song of the day for this article
+is one I came across again just now
+for the first time in 15 years.
+I remember it being very emotional for me,
+back when me and my wife first moved out
+after getting married right out of high school.
+We knew nobody in that small town.
+Adhesive by Stone Temple Pilots.
+I have no idea what it's about.
+I suppose it's just nostalgic
+for me personally, and me only.
