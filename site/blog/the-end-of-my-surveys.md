@@ -20,13 +20,12 @@ But none of them turned into friendships.
 The few people who still do my surveys,
 for them it is merely a fun little side quest.
 
-I think it's because something is broken within me.
-I'm unable to form friendships, and always have been.
-At the very least, I can trace it back to Kindergarten,
-when a traumatic event drastically changed my worldview.
-Fortunately my worldview has since been corrected,
-but I lost out on learning how to socialize
+Partly it's because something is broken within me.
+I was traumatized as a kid, and though I've healed,
+I still lost out on learning how to socialize
 during the most critical years of my youth.
+One of my next books will hopefully prevent that
+from happening to others, by inspiring legislation fixes.
 
 Anyway, it doesn't matter now.
 The fact is, I have no more friends.
