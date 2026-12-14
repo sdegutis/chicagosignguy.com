@@ -1,6 +1,6 @@
 ---
 title: Homeless people I've met
-image: /img/lesbian.jpg
+image: /img/homeless.jpg
 date: 2026-12-12
 list: Thoughts
 ---
