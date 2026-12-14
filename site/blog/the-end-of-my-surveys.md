@@ -84,6 +84,8 @@ and St. Stephen, and St. Paul, and...
 Anyway, 4 books already published, 3 to go,
 and all three are mostly done.*
 
+Here's a little video I put together.
+
 <div style="position:relative; padding-bottom:56.25%; height:0">
 <iframe style="position:absolute; top:0; left:0; width:100%; height:100%"
   src="https://www.youtube.com/embed/RPNAPC3SjAw?si=dx_CEf7c9a41RVkJ"
