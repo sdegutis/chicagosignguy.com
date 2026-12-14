@@ -45,7 +45,7 @@ One day, while I was living in Chicago, I saw a couple sitting down, panhandling
 
 I told them I was homeless and getting rained on sometimes, and they recommended buying a tarp, which is what they used. I offered them one of my poster boards for their sign, which they accepted. I offered to use my thick Sharpie markers, and they said they had markers of their own. I came back later and saw that the girl had drawn a cartoon on it with something witty. I never saw them again.
 
-## The homeless tent guy
+## The tent guy
 
 I saw him looking at porn one time under his little tent on his laptop. He was watching it with the laptop right next to the entrance of his makeshift tent, where anyone who passed by could see. It was about 9pm at night, so it seemed to me that almost nobody would see it. And I figured, if he would do it once, he would likely do it again, so he will eventually get caught. So I decided not to call the police or try to convince him to stop.
 
@@ -64,7 +64,7 @@ I saw her again when I was in Taco Bell. She came up to me and again asked for a
 
 The few times I saw here again were out in the morning, as she was walking around or laying down. One time I walked by and she was not modest, so I called out to her in a somewhat fatherly way to adjust her clothing, which, to my surprise, she immediately did, but without looking up at anyone.
 
-## The homeless girl
+## The crack head
 
 One homeless woman practically lived in a doorway near where I stood for my surveys. For my first signs, I used cardboard I found near the trashcan, before I realized Blick sold cheap poster boards. Later I realized she was using these to sit on.
 
@@ -75,6 +75,8 @@ Once, a homeless man came up to me, telling me he's her husband, and tried to pe
 She once angrily asked me why I don't find a new spot, and I said it's because I met many people in this spot that I look forward to talking to. She then declared that it's the college kids I'm after, that I'm trying to get into their heads, and that I'm a pedophile for it. She kept insulting me and telling me to leave. Not knowing what to do, but wanting to be done giving in to bullies, I stood in my same spot, but began to sing Creep by Radiohead to be ironic.
 
 A few days after that, I saw her talking with an aggressive panhandler in a gray hoodie and pointing at me. They were both giving me dirty looks. Another day, I saw that same panhandler talking to one of the sidewalk cleaners that often walks by, who has the same eyes as him, and pointing at me. They were both looking at me and giving me dirty looks as they talked. Both of them had the same eyes as one of the morning workers of Panera.
+
+One time, when she asked me to move and find another spot, like she typically does, I said no, and I was in a particularly bad mood, so I told her she was just going to spend it on crack anyway. She snapped back, "I can spend my money on whatever I want." She didn't deny spending it on crack, and the first time I saw her, the SAIC students had called an ambulance for her because she was passed out and unresponsive.
 
 When I was sleeping on the sidewalk in Chicago, she passed by on several different days, telling me she hopes a car goes over the curb and hits me. She said this each time she saw me, and often said she hopes I die.
 
@@ -93,6 +95,12 @@ He came to me a few more times, and we played chess a few more times, sometimes 
 The next time I saw his chessboard was in the Taco Bell. Someone who loitered there often, he offered to play chess with me, after seeing me there a few times. But it was the homeless man's chess board. I only played with him once. I think I asked where he got the board, and I think he lied.
 
 The next time I saw the homeless man, he didn't have a chess board. I think he told some story about losing it or forgetting it, but I think it was stolen from him. I offered to buy him a new one. I only saw him once or twice after that, but I had forgotten to buy him the new chess set. I never saw him again.
+
+## The aggressive panhandler
+
+His story is partly documented in the crack head story, as they were friends. But one thing worth mentioning is how I met him. I was holding one of my survey signs, and he was panhandling aggressively nearby, going up to people and saying "can you help me out? not tomorrow but today!" He saw me, and felt friendly I guess, because he came up to me and offered some advice, saying that "it's about the words you choose."
+
+The last time I saw him, I was playing chess with the chess player next to Walgreens. We heard a commotion nearby, and looked over. At the entrance to the Walgreens, he was there, surrounded by police officers, and arguing loudly with them. The chess player said "that guy's a bully," and that he's finally getting what was coming to him for it. I'm not sure if he got arrested, I think he did. That was mid summer, and I've never seen him again.
 
 ## The meth guy
 
