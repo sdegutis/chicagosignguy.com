@@ -84,6 +84,9 @@ and St. Stephen, and St. Paul, and...
 Anyway, 4 books already published, 3 to go,
 and all three are mostly done.*
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RPNAPC3SjAw?si=dx_CEf7c9a41RVkJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<!-- 
 Song of the day for this article
 is one I came across again just now
 for the first time in 15 years.
@@ -94,4 +97,4 @@ We knew nobody in that small town.
 Adhesive by Stone Temple Pilots.
 I have no idea what it's about.
 I suppose it's just nostalgic
-for me personally, and me only.
+for me personally, and me only. -->
