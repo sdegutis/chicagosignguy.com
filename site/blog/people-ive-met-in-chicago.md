@@ -24,7 +24,7 @@ Over the past year, I've met many people while doing my surveys. Some of them I 
 
 ## The worse advice girl
 
-The most recent person I met, she came out holding a sign that said "even worse advice, $2" and said she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
+The most recent person I met was a young woman, who came out holding a sign that said "even worse advice, $2". She told me she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
 
 We talked for a bit while holding our signs, and two customers came up and bought some advice from us. I tried to give her all the money I made but she stuffed it into my coat pocket. She said she was thinking of dropping out and going toward psychology.
 
