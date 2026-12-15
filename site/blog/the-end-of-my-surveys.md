@@ -59,11 +59,6 @@ and I was hoping that my Epilogue would parallel it,
 finally finding a perfect fairy tale First Kiss ending.
 I suppose my Epilogue will be about how I failed to, instead.
 
-Anyway, I'll come to my spot next Sunday at 1pm,
-just to say hi to the 3 people reading this right now,
-assuming they don't have lives or busy schedules.
-(They do.)
-
 *I hope my theology is correct,
 which says that God will let you die
 when you have fulfilled your purpose in this life.
