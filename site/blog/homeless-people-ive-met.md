@@ -1,7 +1,7 @@
 ---
 title: Homeless people I've met
 image: /img/homeless.jpg
-date: 2026-12-12
+date: 2026-12-11
 list: Thoughts
 ---
 
