@@ -59,25 +59,6 @@ and I was hoping that my Epilogue would parallel it,
 finally finding a perfect fairy tale First Kiss ending.
 I suppose my Epilogue will be about how I failed to, instead.
 
-*I hope my theology is correct,
-which says that God will let you die
-when you have fulfilled your purpose in this life.
-And I really hope that my purpose are these 7 books.
-Because when they're all finished,
-then hopefully God will let me die in my sleep,
-and I can finally go to Heaven,
-where I know the saints are waiting for me,
-and I'll finally have friends.
-I know they're waiting for me
-because I felt a deep connection
-when I read about each of them.
-I am eager to meet St. Thomas More,
-and St. Francis of Assisi, and St. Augustine,
-and St. Benedict, and St. Francis de Sales,
-and St. Stephen, and St. Paul, and...
-Anyway, 4 books already published, 3 to go,
-and all three are mostly done.*
-
 Here's a little video I put together.
 
 <div style="position:relative; padding-bottom:56.25%; height:0">
